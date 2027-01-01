@@ -1,20 +1,20 @@
 # INZO Rotina OS
 
-Progressive Web App for personal routine planning. The site is served as static files; personal routine data is saved in the browser on the device and is not synchronized to a server.
+Aplicação web progressiva para organizar a rotina pessoal. O site é composto por ficheiros estáticos; os dados pessoais da rotina ficam guardados no navegador deste dispositivo e não são sincronizados com um servidor.
 
-## Open on a tablet
+## Abrir num tablet
 
-1. Open the GitHub Pages address in the tablet browser.
-2. Keep the connection available for the first visit so the app and Bible data can load and be cached.
-3. Use the browser menu to choose **Add to Home screen** or **Install app**.
-4. Open INZO from the new home-screen icon. Previously cached files can then work offline.
+1. Abre o endereço do GitHub Pages no navegador do tablet.
+2. Mantém a ligação à internet na primeira visita para carregar e guardar em cache a aplicação e os textos bíblicos.
+3. No menu do navegador, escolhe **Adicionar ao ecrã inicial** ou **Instalar aplicação**.
+4. Abre o INZO pelo novo ícone. Os ficheiros já guardados em cache poderão funcionar offline.
 
-Browser support for notifications and speech features varies by device. Allow permissions only if you want to use those features.
+O suporte a notificações e voz varia conforme o dispositivo. Concede permissões apenas se quiseres usar essas funcionalidades.
 
-## Files
+## Ficheiros
 
-- `index.html`, `app.css`, `app.js` — app interface and behavior
-- `bible.json` — Bible text bundled with the app
-- `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png` — PWA installation and offline cache
+- `index.html`, `app.css`, `app.js` — interface e funcionamento
+- `bible.json` — texto bíblico incluído na aplicação
+- `manifest.json`, `sw.js`, `icon-192.png`, `icon-512.png` — instalação PWA e cache offline
 
-The app does not have an account or cloud backup. Clearing browser/site data can erase locally saved routine information; export a backup from the app before changing or resetting the device.
+A aplicação não tem conta nem cópia na nuvem. Limpar os dados do site no navegador pode apagar a rotina guardada; exporta uma cópia na aplicação antes de trocar ou reiniciar o dispositivo.
